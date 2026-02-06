@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekibimiz | The Loop Coffee</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">THE <span>LOOP</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="task2.html">Paketler</a></li>
+            <li><a href="team.html">Ekibimiz</a></li>
+        </ul>
+    </nav>
+<main>
+    <section class="vision-manifesto">
+        <div class="manifesto-wrapper">
+            <span class="upper-title">Kurumsal Vizyon</span>
+            <p class="main-vision">
+                "Alanında uzman kadromuzla, nitelikli kahve deneyimini profesyonel bir çalışma disipliniyle senkronize ediyor; teknoloji odaklı topluluğumuzun her adımda ihtiyaç duyduğu konforu ve dijital desteği operasyonel bir standart haline getiriyoruz."</h4>
+            </p>
+            
+    </section>
+<main class="team-container">
+    <div class="member-card ekip">
+        <img src="ben.jpg" alt="Zeynep Rana Kurt" class="main-photo">
+        
+        <div class="cert-overlay" id="certOverlay">
+            <div class="cert-content">
+                <img src="sertifika.jpg" alt="FlexFarm Başarı Sertifikası">
+                <button class="close-btn" onclick="toggleCert()">Kapat</button>
+            </div>
+        </div>
+
+        <div class="info-overlay">
+            <h3>Zeynep Rana Kurt</h3>
+            <p>Full Stack Developer</p>
+            <div class="extra-info">
+                <ul>
+                    <li>HTML, CSS, JavaScript</li>
+                    <li>C#, Dart (Flutter)</li>
+                </ul>
+            </div>
+            <button class="view-cert-btn" onclick="toggleCert()">
+                📜 Sertifikayı Doğrula
+            </button>
+        </div>
+    </div> <div class="member-card ekip">
+        <img src="barista.jpg" alt="Ege Parlak" class="main-photo">
+        <div class="info-overlay">
+            <h3>Ege Parlak</h3>
+            <p>Barista</p>
+            <div class="extra-info">
+                <h4>Uzmanlık Alanları:</h4>
+                <ul>
+                    <li>Latte Art & Süt Tasarımı</li>
+                    <li>V60 & Chemex Demleme</li>
+                    <li>Espresso Kalibrasyonu</li>
+                </ul>
+                <h4>İletişim:</h4>
+                <p>ege.parlak@extrame.com</p>
+            </div>
+        </div>
+    </div> <div class="member-card ekip">
+        <img src="patron.jpg" alt="Halit Akay" class="main-photo">
+        <div class="info-overlay">
+            <h3>Halit Akay</h3>
+            <p>Founder & CEO</p>
+            <div class="extra-info">
+                <h4>Uzmanlık Alanları:</h4>
+                <ul>
+                    <li>Stratejik Planlama</li>
+                    <li>Operasyonel Süreç Tasarımı</li>
+                    <li>Bütçe ve Finansal Analiz</li>
+                </ul>
+                <h4>İletişim:</h4>
+                <p>halit.akay@extrame.com</p>
+            </div>
+        </div>
+    </div> </main>
+
+    <div style="text-align: center; margin-bottom: 50px;">
+        <a href="index.html" style="color: var(--primary-color); font-weight: bold; text-decoration: none;">← Ana Sayfaya Dön</a>
+    </div>
+
+    <footer>
+        <p>© 2026 The Loop Coffee | Q-Line Solutions Sprint 3</p>
+    </footer>
+<script>
+function toggleCert() {
+    const overlay = document.getElementById('certOverlay');
+    overlay.classList.toggle('active');
+}
+</script>
+</body>
+</html>
